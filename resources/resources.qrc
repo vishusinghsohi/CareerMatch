@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file>icons/chevron-down.png</file>
+        <file>icons/chevron-down@2x.png</file>
+        <file>icons/chevron-up.png</file>
+        <file>icons/chevron-up@2x.png</file>
+    </qresource>
+</RCC>
